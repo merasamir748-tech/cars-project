@@ -1,0 +1,276 @@
+/* General Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+/* Navigation Bar */
+nav {
+    background-color: #172554;
+    color: white;
+    padding: 20px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 26px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav ul li a:hover {
+    color: #facc15;
+}
+
+
+/* Home Section */
+.home {
+    min-height: 70vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #dbeafe;
+}
+
+.home h1 {
+    font-size: 50px;
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 20px;
+    color: #444;
+    max-width: 650px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+
+/* Cars Section */
+.cars {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.cars h2 {
+    font-size: 35px;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+.cars-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.car-card {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.car-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.car-card h3 {
+    color: #172554;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.car-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.car-card h4 {
+    color: #2563eb;
+    margin: 15px 0 20px;
+    font-size: 20px;
+}
+
+
+/* Booking Section */
+.booking {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #dbeafe;
+}
+
+.booking h2 {
+    font-size: 35px;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.booking-form {
+    background-color: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.booking-form label {
+    margin-bottom: 8px;
+    color: #172554;
+    font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.booking-form button {
+    border: none;
+    cursor: pointer;
+}
+
+
+/* About Section */
+.about {
+    padding: 60px 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2 {
+    color: #172554;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    color: #444;
+}
+
+
+/* Contact Section */
+.contact {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #172554;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home h1 {
+        font-size: 35px;
+    }
+
+    .cars {
+        padding: 40px 15px;
+    }
+
+    .car-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
